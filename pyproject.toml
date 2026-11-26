@@ -1,10 +1,10 @@
 [project]
 name = "ideal-functions"
 version = "0.1.0"
-description = "Add your description here"
+description = "DLMDSPWP01 assignment"
 readme = "README.md"
 authors = [
-    { name = "KaiKnoechel", email = "s3853090@rz.uni-frankfurt.de" }
+    { name = "Kai Rene Knöchel", email = "kai-rene.knoechel@iu-study.org" }
 ]
 requires-python = ">=3.12"
 dependencies = [
