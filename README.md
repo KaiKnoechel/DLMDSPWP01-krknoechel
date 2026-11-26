@@ -50,24 +50,3 @@ uv run pytest
 uv run ruff check .
 uv run mypy src tests
 ```
-
-## Git Workflow
-
-Example team workflow, assuming the remote repository has a `develop` branch:
-
-```powershell
-git clone --branch develop <repository-url>
-cd <repository-directory>
-git switch -c feature/new-function
-```
-
-After implementing and testing the change:
-
-```powershell
-git add .
-git commit -m "Add new function"
-git push -u origin feature/new-function
-```
-
-Open a pull request from `feature/new-function` into `develop` for team review
-before merging.
